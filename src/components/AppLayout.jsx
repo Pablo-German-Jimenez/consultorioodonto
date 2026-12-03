@@ -38,7 +38,7 @@ export default function AppLayout() {
           <span className="demo-badge"><span className="status-dot" />Modo demostración</span>
           <button className="profile-button" type="button" aria-label="Perfil de la doctora">
             <span className="avatar">DR</span>
-            <span className="profile-copy"><strong>Dra. Pérez</strong><small>Consultorio</small></span>
+            <span className="profile-copy"><strong>Dra. Pereyra Florencia</strong><small>Consultorio</small></span>
             <span className="chevron" aria-hidden="true">⌄</span>
           </button>
         </div>
